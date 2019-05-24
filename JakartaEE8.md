@@ -7,14 +7,20 @@
    set JAVA_HOME and PATH
 
 2. Downloaded and installed Glassfish5
+
    https://projects.eclipse.org/projects/ee4j.glassfish/downloads
+
    glassfish-5.1.0.zip
 
 3. When starting Glassfish5 received...
+
    "WARNING: Could not open/create prefs root node Software\JavaSoft\Prefs at root 0x80000002. Windows RegCreateKeyEx(...) returned error code 5."
-regedit
-see: https://github.com/julienvollering/MIAmaxent/issues/1
-HKEY_LOCAL_MACHINE\Software\WOW6432Node\JavaSoft\Prefs
+
+   see: https://github.com/julienvollering/MIAmaxent/issues/1
+
+   regedit
+
+   HKEY_LOCAL_MACHINE\Software\WOW6432Node\JavaSoft\Prefs
 
 
 changes to my app...
