@@ -120,8 +120,8 @@
 
    Add cert
 
-  `C:\"Program Files"\Git\mingw64\bin\openssl s_client -connect smtp.ionos.com:465 -servername smtp.ionos.com:465
-keytool -import -alias smtp.ionos.com -file ionos.crt -keystore cacerts.jks`
+  `C:\"Program Files"\Git\mingw64\bin\openssl s_client -connect smtp.yourdomain.com:465 -servername smtp.yourdomain.com:465
+   keytool -import -alias smtp.yourdomain.com -file yourdomain.crt -keystore cacerts.jks`
 
 
 
