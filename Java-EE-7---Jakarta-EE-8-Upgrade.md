@@ -85,10 +85,13 @@
    @FacesConfig(version = FacesConfig.Version.JSF_2_3)
    public class Jsf23Activator {}
    ```
+   @Inject resulted in NullPointerException
 
-   Dependency injection did not work
+   see: https://stackoverflow.com/questions/7665673/how-to-inject-ejb-persistencecontext-inject-autowired-etc-in-facesconve
+   ```
+   @FacesValidator(value = "MyValidator", managed = true)
+   ```
 
-  `@FacesValidator(value = "MyValidator", managed = true)`
 
    javax.mail.MessagingException: Could not connect to SMTP host: smtp.1and1.com, port: 465;
 
