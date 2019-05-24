@@ -25,8 +25,8 @@
 4. Changes to my app...
 
    **pom.xml**
-
-   `<dependency>`
+   ```
+   <dependency>
 
        <groupId>javax</groupId>
 
@@ -36,8 +36,8 @@
 
        <scope>provided</scope>
 
-   `</dependency>`
-
+   </dependency>
+   ```
    **web.xml**
 
    `<web-app version="4.0"`
