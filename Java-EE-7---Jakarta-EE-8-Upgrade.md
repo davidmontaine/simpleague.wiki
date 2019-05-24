@@ -76,12 +76,15 @@
 
    **faces-config.xml**
 
-<?xml version='1.0' encoding='UTF-8'?>
-<faces-config version="2.3"
-              xmlns="http://xmlns.jcp.org/xml/ns/javaee"
-              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-              xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_3.xsd">
+  `<?xml version='1.0' encoding='UTF-8'?>`
 
+   <faces-config version="2.3"
+
+                 xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+
+                 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+                 xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_3.xsd">
 
 Activate JSF 2.3 
 
