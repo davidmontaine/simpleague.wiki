@@ -26,7 +26,7 @@
 
    **pom.xml**
 
-   `<dependency>'
+   `<dependency>`
 
        <groupId>javax</groupId>
 
@@ -50,15 +50,15 @@
 
    **beans.xml**
          
-  `<beans version="2.0"`
+   `<beans version="2.0"`
 
-          xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+           xmlns="http://xmlns.jcp.org/xml/ns/javaee"
 
-          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 
-          xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/beans_2_0.xsd"
+           xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/beans_2_0.xsd"
 
-         `bean-discovery-mode="all">`
+          bean-discovery-mode="all">
 
 
 persistence.xml
