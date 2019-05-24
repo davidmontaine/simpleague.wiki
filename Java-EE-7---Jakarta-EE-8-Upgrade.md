@@ -24,7 +24,7 @@
 
 4. Changes to my app...
 
-   pom.xml
+   **pom.xml**
 
    `<dependency>`
 
@@ -38,7 +38,7 @@
 
    `</dependency>`
 
-   web.xml
+   **web.xml**
 
    `<web-app version="4.0"`
 
