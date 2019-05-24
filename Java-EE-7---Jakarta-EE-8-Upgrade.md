@@ -26,7 +26,7 @@
 
    **pom.xml**
 
-   `<dependency>
+   `<dependency>'
 
        <groupId>javax</groupId>
 
@@ -36,7 +36,7 @@
 
        <scope>provided</scope>
 
-    </dependency>`
+   `</dependency>`
 
    **web.xml**
 
