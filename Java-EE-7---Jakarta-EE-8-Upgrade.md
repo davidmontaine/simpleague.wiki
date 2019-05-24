@@ -108,22 +108,21 @@
 
   `public class Jsf23Activator {}`
 
+   Dependency injection did not work
 
+  `@FacesValidator(value = "MyValidator", managed = true)`
 
+   javax.mail.MessagingException: Could not connect to SMTP host: smtp.1and1.com, port: 465;
 
-dependency injection not working
+   nested exception is:
 
-@FacesValidator(value = "MyValidator", managed = true)
-
-
-  javax.mail.MessagingException: Could not connect to SMTP host: smtp.1and1.com, port: 465;
-  nested exception is:
 	javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
 
-Add cert
+   Add cert
 
-C:\"Program Files"\Git\mingw64\bin\openssl s_client -connect smtp.ionos.com:465 -servername smtp.ionos.com:465
-keytool -import -alias smtp.ionos.com -file ionos.crt -keystore cacerts.jks
+  `C:\"Program Files"\Git\mingw64\bin\openssl s_client -connect smtp.ionos.com:465 -servername smtp.ionos.com:465
+keytool -import -alias smtp.ionos.com -file ionos.crt -keystore cacerts.jks`
+
 
 
 
