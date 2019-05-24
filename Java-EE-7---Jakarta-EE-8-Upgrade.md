@@ -111,6 +111,4 @@
    ```
    Inconsistent Module State
 
-   clear folder
-
-   C:\Users\david\glassfish5\glassfish\domains\domain1\generated
+   clear folder: C:\Users\david\glassfish5\glassfish\domains\domain1\generated
