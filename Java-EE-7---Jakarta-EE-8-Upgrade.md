@@ -84,26 +84,26 @@
 
                  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_3.xsd">
 
-Activate JSF 2.3 
+   Received the following exception related to JSF 2.3...
 
-[2019-05-12T10:53:52.635-0400] [glassfish 5.1] [FATAL] [] [javax.enterprise.resource.webcontainer.jsf.context] [tid: _ThreadID=155 _ThreadName=http-listener-1(1)] [timeMillis: 1557672832635] [levelValue: 1100] [[
-  No associated message
-javax.faces.FacesException
+   javax.faces.FacesException
+
 	at com.sun.faces.lifecycle.ProcessValidationsPhase.execute(ProcessValidationsPhase.java:61)
+
 	at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:76)
+
 	at com.sun.faces.lifecycle.LifecycleImpl.execute(LifecycleImpl.java:177)
 
-https://github.com/javaserverfaces/mojarra/issues/4270
-        
-        
-package com.simpleague.web;
+   see: https://github.com/javaserverfaces/mojarra/issues/4270
+                
+`package com.simpleague.web;`
 
-import javax.enterprise.context.ApplicationScoped;
-import javax.faces.annotation.FacesConfig;
+`import javax.enterprise.context.ApplicationScoped;`
+`import javax.faces.annotation.FacesConfig;`
 	
-@ApplicationScoped
-@FacesConfig(version = FacesConfig.Version.JSF_2_3)
-public class Jsf23Activator {}
+`@ApplicationScoped`
+`@FacesConfig(version = FacesConfig.Version.JSF_2_3)`
+`public class Jsf23Activator {}`
 
 
 dependency injection not working
