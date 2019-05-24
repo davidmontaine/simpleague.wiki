@@ -1,6 +1,6 @@
 1. Downloaded and installed AdoptOpenJDK
 
-   https://adoptopenjdk.net/
+   https://adoptopenjdk.net
 
    OpenJDK8U-jdk_x64_windows_hotspot_8u212b03.zip
 
