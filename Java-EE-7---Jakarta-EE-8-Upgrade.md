@@ -76,7 +76,7 @@
 
    **faces-config.xml**
 
-  `<faces-config version="2.3"
+  `<faces-config version="2.3"`
 
                  xmlns="http://xmlns.jcp.org/xml/ns/javaee"
 
