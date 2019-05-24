@@ -13,9 +13,9 @@
    glassfish-5.1.0.zip
 
 3. When starting Glassfish5 received...
-
-   "WARNING: Could not open/create prefs root node Software\JavaSoft\Prefs at root 0x80000002. Windows RegCreateKeyEx(...) returned error code 5."
-
+   ```
+   WARNING: Could not open/create prefs root node Software\JavaSoft\Prefs at root 0x80000002. Windows RegCreateKeyEx(...) returned error code 5.
+   ```
    see: https://github.com/julienvollering/MIAmaxent/issues/1
 
    regedit
