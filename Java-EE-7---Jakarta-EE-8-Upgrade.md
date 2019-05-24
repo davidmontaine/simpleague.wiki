@@ -58,7 +58,7 @@
 
            xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/beans_2_0.xsd"
 
-          bean-discovery-mode="all">
+           bean-discovery-mode="all">
 
 
 persistence.xml
