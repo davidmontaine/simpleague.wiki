@@ -105,7 +105,7 @@
    ```
 7. Received the following exception running integration tests:
    ```
-  Exception during lifecycle processing
+     Exception during lifecycle processing
 org.glassfish.deployment.common.DeploymentException: Error in linking security policy for test -- Inconsistent Module State
 	at com.sun.enterprise.security.ee.SecurityUtil.linkPolicyFile(SecurityUtil.java:312)
    ```
