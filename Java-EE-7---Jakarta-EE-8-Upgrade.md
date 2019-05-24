@@ -22,7 +22,7 @@
 
    HKEY_LOCAL_MACHINE\Software\WOW6432Node\JavaSoft\Prefs
 
-4. Changes to my app...
+4. Changes to my app:
 
    **pom.xml**
    ```
@@ -67,7 +67,7 @@
                  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_3.xsd">
    ```
 
-5. Received the following exception related to JSF 2.3...
+5. Received the following exception related to JSF 2.3:
    ```
    javax.faces.FacesException
 	at com.sun.faces.lifecycle.ProcessValidationsPhase.execute(ProcessValidationsPhase.java:61)
