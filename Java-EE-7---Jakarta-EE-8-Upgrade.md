@@ -28,13 +28,13 @@
 
    `<dependency>`
 
-       `<groupId>javax</groupId>`
+       <groupId>javax</groupId>
 
-       `<artifactId>javaee-api</artifactId>`
+       <artifactId>javaee-api</artifactId>
 
-       `<version>8.0</version>`
+       <version>8.0</version>
 
-       `<scope>provided</scope>`
+       <scope>provided</scope>
 
    `</dependency>`
 
