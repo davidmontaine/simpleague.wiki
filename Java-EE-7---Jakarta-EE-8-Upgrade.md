@@ -94,9 +94,8 @@
 6. Received the following exception trying to connect via SMTPS:
    ```
    javax.mail.MessagingException: Could not connect to SMTP host: smtp.1and1.com, port: 465;
-
    nested exception is:
-	javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+         javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
    ```
    Add cert
    ```
