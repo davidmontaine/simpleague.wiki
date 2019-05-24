@@ -27,7 +27,6 @@
    pom.xml
 
    `<dependency>`
-
        <groupId>javax</groupId>
 
        <artifactId>javaee-api</artifactId>
@@ -35,7 +34,6 @@
        <version>8.0</version>
 
        <scope>provided</scope>
-
    `</dependency>`
 
 
