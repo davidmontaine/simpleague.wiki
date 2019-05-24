@@ -100,6 +100,7 @@
    Add cert
    ```
    C:\"Program Files"\Git\mingw64\bin\openssl s_client -connect smtp.yourdomain.com:465 -servername smtp.yourdomain.com:465
+   (save output to yourdomain.crt)
    keytool -import -alias smtp.yourdomain.com -file yourdomain.crt -keystore cacerts.jks
    ```
 [2019-05-12T10:22:03.357-0400] [glassfish 5.1] [SEVERE] [NCLS-CORE-00026] [javax.enterprise.system.core] [tid: _ThreadID=46 _ThreadName=admin-listener(2)] [timeMillis: 1557670923357] [levelValue: 1000] [[
