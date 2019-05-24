@@ -1,6 +1,9 @@
 1. Downloaded and installed AdoptOpenJDK
+
    https://adoptopenjdk.net/
+
    OpenJDK8U-jdk_x64_windows_hotspot_8u212b03.zip
+
    set JAVA_HOME and PATH
 
 2. Downloaded and installed Glassfish5
