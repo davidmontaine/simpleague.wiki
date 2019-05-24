@@ -85,7 +85,7 @@
    @FacesConfig(version = FacesConfig.Version.JSF_2_3)
    public class Jsf23Activator {}
    ```
-   @Inject resulted in NullPointerException
+   @Inject in FacesValidator resulted in NullPointerException
 
    see: https://stackoverflow.com/questions/7665673/how-to-inject-ejb-persistencecontext-inject-autowired-etc-in-facesconve
    ```
