@@ -91,23 +91,18 @@
    ```
    @FacesValidator(value = "MyValidator", managed = true)
    ```
-
-
+6. Received the following exception trying to connect via SMTPS:
+   ```
    javax.mail.MessagingException: Could not connect to SMTP host: smtp.1and1.com, port: 465;
 
    nested exception is:
-
 	javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
-
+   ```
    Add cert
-
-  `C:\"Program Files"\Git\mingw64\bin\openssl s_client -connect smtp.yourdomain.com:465 -servername smtp.yourdomain.com:465
-
-   keytool -import -alias smtp.yourdomain.com -file yourdomain.crt -keystore cacerts.jks`
-
-
-
-
+   ```
+   C:\"Program Files"\Git\mingw64\bin\openssl s_client -connect smtp.yourdomain.com:465 -servername smtp.yourdomain.com:465
+   keytool -import -alias smtp.yourdomain.com -file yourdomain.crt -keystore cacerts.jks
+   ```
 [2019-05-12T10:22:03.357-0400] [glassfish 5.1] [SEVERE] [NCLS-CORE-00026] [javax.enterprise.system.core] [tid: _ThreadID=46 _ThreadName=admin-listener(2)] [timeMillis: 1557670923357] [levelValue: 1000] [[
   Exception during lifecycle processing
 org.glassfish.deployment.common.DeploymentException: Error in linking security policy for test -- Inconsistent Module State
