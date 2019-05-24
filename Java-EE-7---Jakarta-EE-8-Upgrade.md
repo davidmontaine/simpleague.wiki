@@ -67,16 +67,13 @@
                  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_3.xsd">
    ```
 
-   Received the following exception related to JSF 2.3...
-
+5. Received the following exception related to JSF 2.3...
+   ```
    javax.faces.FacesException
-
 	at com.sun.faces.lifecycle.ProcessValidationsPhase.execute(ProcessValidationsPhase.java:61)
-
 	at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:76)
-
 	at com.sun.faces.lifecycle.LifecycleImpl.execute(LifecycleImpl.java:177)
-
+   ```
    see: https://github.com/javaserverfaces/mojarra/issues/4270
                 
   `package com.simpleague.web;`
