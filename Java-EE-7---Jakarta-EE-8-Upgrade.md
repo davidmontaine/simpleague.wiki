@@ -35,46 +35,37 @@
    ```
    **web.xml**
    ```
-   <web-app version="4.0"`
+   <web-app version="4.0"
             xmlns="http://xmlns.jcp.org/xml/ns/javaee"
             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
    ```
    **beans.xml**
-         
-   `<beans version="2.0"`
-
-           xmlns="http://xmlns.jcp.org/xml/ns/javaee"
-
-           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-
-           xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/beans_2_0.xsd"
-
-           bean-discovery-mode="all">
-
+   ```           
+   <beans version="2.0"
+          xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/beans_2_0.xsd"
+          bean-discovery-mode="all">
+   ```
    **persistence.xml**
-
-   `<persistence version="2.2"`
-
-                 xmlns="http://xmlns.jcp.org/xml/ns/persistence
-
-                 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-
-                 xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence 
-
-                 http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd">
-
+   ```
+   <persistence version="2.2"
+                xmlns="http://xmlns.jcp.org/xml/ns/persistence
+                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence 
+                http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd">
+       .
+       .
        <property name="eclipselink.target-database" value="MySQL4" />
-
+   ```
    **faces-config.xml**
-
-    `<faces-config version="2.3"`
-
+   ```
+   <faces-config version="2.3"
                  xmlns="http://xmlns.jcp.org/xml/ns/javaee"
-
                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-
                  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-facesconfig_2_3.xsd">
+   ```
 
    Received the following exception related to JSF 2.3...
 
