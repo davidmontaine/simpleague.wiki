@@ -111,4 +111,6 @@
    ```
    Inconsistent Module State
 
+   see: https://stackoverflow.com/questions/7322476/glassfish-deploymentexception-error-in-linking-security-policy-for
+
    clear folder: C:\Users\david\glassfish5\glassfish\domains\domain1\generated
