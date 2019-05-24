@@ -40,10 +40,14 @@
 
    web.xml
 
-`   <web-app version="4.0"`
-            `xmlns="http://xmlns.jcp.org/xml/ns/javaee"`
-            `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+   `<web-app version="4.0"`
+
+             xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
             `xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">`
+
 
 
 beans.xml         
