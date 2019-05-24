@@ -103,13 +103,14 @@
    (save output to yourdomain.crt)
    keytool -import -alias smtp.yourdomain.com -file yourdomain.crt -keystore cacerts.jks
    ```
-[2019-05-12T10:22:03.357-0400] [glassfish 5.1] [SEVERE] [NCLS-CORE-00026] [javax.enterprise.system.core] [tid: _ThreadID=46 _ThreadName=admin-listener(2)] [timeMillis: 1557670923357] [levelValue: 1000] [[
+7. Received the following exception running integration tests:
+   ```
   Exception during lifecycle processing
 org.glassfish.deployment.common.DeploymentException: Error in linking security policy for test -- Inconsistent Module State
 	at com.sun.enterprise.security.ee.SecurityUtil.linkPolicyFile(SecurityUtil.java:312)
+   ```
+   Inconsistent Module State
 
+   clear folder
 
-Inconsistent Module State
-clear folder
-
-C:\Users\david\glassfish5\glassfish\domains\domain1\generated
+   C:\Users\david\glassfish5\glassfish\domains\domain1\generated
