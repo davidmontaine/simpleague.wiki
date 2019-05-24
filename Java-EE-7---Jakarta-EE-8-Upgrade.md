@@ -96,17 +96,17 @@
 
    see: https://github.com/javaserverfaces/mojarra/issues/4270
                 
-   `package com.simpleague.web;`
+  `package com.simpleague.web;`
 
-    import javax.enterprise.context.ApplicationScoped;
+  `import javax.enterprise.context.ApplicationScoped;
 
-    import javax.faces.annotation.FacesConfig;
+  `import javax.faces.annotation.FacesConfig;
 	
-    @ApplicationScoped
+  `@ApplicationScoped
 
-    @FacesConfig(version = FacesConfig.Version.JSF_2_3)
+  `@FacesConfig(version = FacesConfig.Version.JSF_2_3)
 
-    public class Jsf23Activator {}
+  `public class Jsf23Activator {}
 
 
 
