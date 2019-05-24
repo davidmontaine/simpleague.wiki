@@ -96,7 +96,7 @@
 
    see: https://github.com/javaserverfaces/mojarra/issues/4270
                 
-   `package com.simpleague.web;
+   `package com.simpleague.web;`
 
     import javax.enterprise.context.ApplicationScoped;
 
