@@ -63,15 +63,18 @@
    **persistence.xml**
 
    `<persistence version="2.2"`
+
                  xmlns="http://xmlns.jcp.org/xml/ns/persistence
+
                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
                  xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence 
+
                  http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd">
 
        <property name="eclipselink.target-database" value="MySQL4" />
 
-
-faces-config.xml
+   **faces-config.xml**
 
 <?xml version='1.0' encoding='UTF-8'?>
 <faces-config version="2.3"
