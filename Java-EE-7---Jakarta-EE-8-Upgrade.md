@@ -22,18 +22,16 @@
 
    HKEY_LOCAL_MACHINE\Software\WOW6432Node\JavaSoft\Prefs
 
+4. Changes to my app...
 
-changes to my app...
+   pom.xml
 
-
-pom.xml
-
-<dependency>
-    <groupId>javax</groupId>
-    <artifactId>javaee-api</artifactId>
-    <version>8.0</version>
-    <scope>provided</scope>
-</dependency>
+   <dependency>
+       <groupId>javax</groupId>
+       <artifactId>javaee-api</artifactId>
+       <version>8.0</version>
+       <scope>provided</scope>
+   </dependency>
 
 
 web.xml
